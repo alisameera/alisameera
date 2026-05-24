@@ -23,8 +23,6 @@
 
 I'm a final-year Data Science undergraduate who builds end-to-end ML solutions and translates them into business decisions.
 
-My dissertation combined a **Random Forest churn prediction pipeline (AUC 0.93)** with a **supply-chain-inspired 3-tier retention budget framework** — the kind of work that sits at the intersection of machine learning and business strategy.
-
 I'm interested in roles where data analysis directly shapes decisions — whether that's in **analytics consulting**, **data science**, or **business intelligence**.
 
 ---
@@ -64,7 +62,7 @@ I'm interested in roles where data analysis directly shapes decisions — whethe
 
 ## Featured Projects
 
-### 📱 Telecom Churn Prediction & SCM Retention Framework *(Dissertation)*
+### 📱 Telecom Churn Prediction & SCM Retention Framework 
 > End-to-end ML pipeline on 99,999 subscribers · Random Forest · AUC 0.93 · OOB 94.45%
 
 Built a 3-phase churn prediction system for high-value telecom customers. Designed a supply-chain-inspired budget allocation framework that concentrates retention spend on the ~2,300 highest-risk subscribers — reducing wasted spend by ~65%.
