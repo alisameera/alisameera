@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Data Science & Analytics — MS Ramaiah University of Applied Sciences, Bengaluru</b><br/>
-  Final Year • Graduating July 2026 • Open to Data Analyst · Data Scientist · Analytics Consulting Roles
+  Final Year • Open to Data Analyst · Data Scientist · Analytics Consulting Roles
 </p>
 
 <p align="center">
@@ -136,5 +136,5 @@ Segmented customers into 4 behavioural clusters and translated each into a speci
 ---
 
 <p align="center">
-  <i>Open to full-time roles from December 2026 · Bengaluru, India</i>
+  <i>Open to full-time roles· Bengaluru, India</i>
 </p>
