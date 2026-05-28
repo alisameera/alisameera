@@ -23,7 +23,7 @@
 
 I'm a final-year Data Science undergraduate who builds end-to-end ML solutions and translates them into business decisions.
 
-I'm interested in roles where data analysis directly shapes decisions — whether that's in **analytics consulting**, **data science**, or **business intelligence**.
+I'm interested in roles where data analysis directly shapes decisions whether that's in **analytics consulting**, **data science**, or **business intelligence**.
 
 ---
 
